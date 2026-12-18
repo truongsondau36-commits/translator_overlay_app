@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# Cau hinh / cache sinh ra khi chay thu (khong nen dua len repo)
+settings.json
+translation_cache.json
+
+# Tesseract duoc tai ve luc build local (khong can commit len git,
+# vi workflow GitHub Actions se tu cai lai tu dau moi lan build)
+tesseract/
